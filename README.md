@@ -113,9 +113,6 @@ el historial completo.
 
 ## Licencia
 
-Ver el archivo `LICENSE` de este repositorio.
+Leo Descriptor es software libre: puedes redistribuirlo y/o modificarlo bajo los términos de la Licencia Pública General de GNU (GNU GPL), versión 2 o cualquier versión posterior, publicada por la Free Software Foundation. Ver el archivo `LICENSE` de este repositorio.
 
-
-La parte de Leo Descriptor que usa la API de NVDA, y el código que se suba a este repositorio, se licencian bajo la GNU General Public License, versión 2 o (a tu elección) cualquier versión posterior (GPL-2.0-or-later). Ver el archivo [LICENSE](LICENSE).
-
-El código fuente se subirá a este repositorio para su revisión. Ninguna clave de API viene incluida ni se publicará aquí: cada persona usa su propia clave gratuita de Google AI Studio, guardada solo en su equipo. El archivo `.gitignore` excluye claves y secretos para evitar publicarlos por error.
+Copyright (C) 2026 Ricardo Domínguez
