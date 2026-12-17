@@ -1,0 +1,37 @@
+# Claves y secretos: nunca se publican en este repositorio.
+# Cada persona usa su propia clave de Google AI Studio, guardada solo en su equipo.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+api_key.txt
+api-key.txt
+apikey.txt
+*secret*.json
+*secret*.txt
+*secreto*.json
+*secreto*.txt
+*token*.json
+credentials.json
+clave*.txt
+
+# Configuración e historial locales del complemento
+*.ini.local
+config.local.*
+historial/
+history/
+
+# Python y empaquetado
+__pycache__/
+*.py[cod]
+build/
+dist/
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
